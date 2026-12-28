@@ -1,147 +1,133 @@
-# 🕷️ L1nemiq
+# L1nemiq
 
-### C# Developer • .NET Ecosystem • Software Architecture
+### C# Developer | .NET 8–10
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/C%23-Developer-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-Developer-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/WPF-XAML-5C2D91?style=for-the-badge](https://img.shields.io/badge/WPF-XAML-5C2D91?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Unity-Game_Development-black?style=for-the-badge&logo=unity&logoColor=white](https://img.shields.io/badge/Unity-Game_Development-black?style=for-the-badge\&logo=unity\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Godot-Engine-478CBF?style=for-the-badge&logo=godotengine&logoColor=white](https://img.shields.io/badge/Godot-Engine-478CBF?style=for-the-badge\&logo=godotengine\&logoColor=white)" />
-\</p>
+[![C#](https://img.shields.io/badge/C%23-Developer-512BD4?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![.NET](https://img.shields.io/badge/.NET-8--10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![WPF](https://img.shields.io/badge/WPF-XAML-5C2D91?style=for-the-badge)](https://learn.microsoft.com/dotnet/desktop/wpf/)
+[![MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/maui/)
+[![Unity](https://img.shields.io/badge/Unity-C%23-black?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
+[![Godot](https://img.shields.io/badge/Godot-Engine-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
 
 ---
 
-## 👨‍💻 Обо мне
+## About Me
 
-Привет! Я **L1nemiq** — начинающий разработчик, основное направление которого связано с C#, экосистемой .NET и проектированием программных систем.
+Hi! I'm **L1nemiq** — an aspiring C# developer passionate about software development, system design, and exploring the .NET ecosystem.
 
-Интересуюсь разработкой полноценных программных продуктов, клиент-серверной архитектурой, системной логикой, серверной инфраструктурой и созданием приложений под различные платформы.
+My primary focus is developing applications with C#, especially Windows desktop applications using WPF and XAML. I'm also exploring .NET MAUI for cross-platform development. My projects often focus on server and database connectivity, application logic, and creating clean, user-friendly interfaces.
 
-Стараюсь понимать проект целиком: от общей архитектуры и взаимосвязей компонентов до внутренней логики, интеграций и конечного результата.
+I also have hobby experience in game development using Unity and Godot Engine with C#.
 
-- 🖤 **Username:** `@L1nemiq`
-- 🕷️ **Уровень:** Junior
-- 💻 **Основной язык:** C#
-- ⚙️ **Основная экосистема:** .NET
-- 🖥️ **Desktop:** WPF / XAML
-- 📱 **Cross-platform:** .NET MAUI
-- 🎮 **Game Development:** Unity / Godot Engine
+- **Username:** `@L1nemiq`
+- **Experience level:** Junior
+- **Main language:** C#
+- **Main platform:** .NET
 
-## 🌟 Основные направления
+## Current Activities
 
-- Разработка приложений на C# и платформе .NET.
-- Создание Windows-приложений с использованием WPF и XAML.
-- Кроссплатформенная разработка с помощью .NET MAUI.
-- Проектирование архитектуры программных систем.
-- Разработка клиент-серверных приложений.
-- Настройка серверного окружения и работа с серверной архитектурой.
-- Разработка и интеграция программных компонентов.
-- Работа с базами данных, API и сетевыми технологиями.
-- Разработка игр и изучение игровых движков Unity и Godot Engine.
-- Использование AI-инструментов в процессе разработки и анализа программных систем.
+- Developing applications with C# and the .NET platform.
+- Building Windows desktop applications using WPF / XAML.
+- Exploring cross-platform development with .NET MAUI.
+- Working with client-side logic and software components.
+- Designing software architecture.
+- Developing and integrating client-server systems.
+- Configuring server environments.
+- Working with databases and APIs.
+- Developing games with Unity and Godot Engine.
+- Using AI tools to analyze, understand, and develop software systems.
 
-## 🛠️ Технологии и инструменты
+## Technologies & Tools
 
-**Основной стек**
+**Main Stack**
 
-\<p>   \<img src="[https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=csharp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/WPF-5C2D91?style=flat-square](https://img.shields.io/badge/WPF-5C2D91?style=flat-square)" />   \<img src="[https://img.shields.io/badge/XAML-0C54C2?style=flat-square](https://img.shields.io/badge/XAML-0C54C2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" /> \</p>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-5C2D91?style=flat-square)
+![XAML](https://img.shields.io/badge/XAML-0C54C2?style=flat-square)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 **Game Development**
 
-\<p>   \<img src="[https://img.shields.io/badge/Unity-black?style=flat-square&logo=unity&logoColor=white](https://img.shields.io/badge/Unity-black?style=flat-square\&logo=unity\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white](https://img.shields.io/badge/Godot-478CBF?style=flat-square\&logo=godotengine\&logoColor=white)" /> \</p>
+![Unity](https://img.shields.io/badge/Unity-black?style=flat-square&logo=unity&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
-**Базы данных и серверные технологии**
+**Additional Technologies**
 
-\<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/API-Development-008080?style=flat-square](https://img.shields.io/badge/API-Development-008080?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Client--Server-Architecture-555555?style=flat-square](https://img.shields.io/badge/Client--Server-Architecture-555555?style=flat-square)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Инструменты разработки и контроля версий**
+**Development Tools**
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square\&logo=visualstudio\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**AI-Assisted Development**
+## Practical Experience
 
-- Продвинутое использование AI-инструментов в разработке.
-- Работа с AI для анализа архитектуры и программного кода.
-- Поиск ошибок, отладка и оптимизация решений.
-- Использование ИИ при проектировании и реализации сложных компонентов.
-- Проверка, адаптация и интеграция сгенерированных решений в существующие проекты.
+- Developing personal applications with C#.
+- Building applications for Windows, Android, and iOS.
+- Working with user interfaces and application logic.
+- Practicing client-server system development.
+- Configuring servers and integrating software components.
+- Using Git and GitHub for version control and project management.
+- Working with WPF, .NET MAUI, Unity, and Godot Engine.
+- Advanced use of AI tools throughout the development process.
+- **3–4 years** of experience creating projects with visual development tools, eventually transitioning to full programming languages.
+- **15+ personal projects**, including several large-scale projects.
 
-## 📂 Практический опыт
+## My Development Approach
 
-- Разработка собственных приложений на C#.
-- Создание Windows Desktop Applications.
-- Работа с WPF / XAML и пользовательскими интерфейсами.
-- Изучение и разработка приложений с использованием .NET MAUI.
-- Опыт работы с игровыми движками Unity и Godot Engine.
-- Разработка клиент-серверных систем.
-- Настройка серверного окружения и интеграция серверных компонентов.
-- Работа с Git и GitHub для контроля версий и управления проектами.
-- Работа с архитектурой приложений и взаимодействием отдельных компонентов.
-- **3–4 года** разработки проектов в Newcatroid.
-- **15+ собственных проектов**, включая несколько крупных.
+For me, software development is not just about writing code — it's about building a complete software product.
 
-## ⚙️ Подход к разработке
+- **Architecture:** Designing application structure and component interactions.
+- **Backend:** Configuring environments and organizing client-server communication.
+- **Integration:** Combining separate modules and software components.
+- **Git:** Version control and change management.
+- **AI:** Analyzing code, finding bugs, and solving complex technical problems.
+- **Completion:** Testing, fixing issues, and bringing projects to fully functional releases.
 
-Для меня разработка — это не только написание кода, но и полноценная работа над программным продуктом.
+## Goals & Growth
 
-В процессе разработки уделяю внимание:
+- Developing my skills in C# and .NET.
+- Deepening my knowledge of WPF and .NET MAUI.
+- Improving my software architecture and system design skills.
+- Exploring server-side technologies, APIs, and networking.
+- Improving my database development skills.
+- Expanding my knowledge of Unity and Godot Engine.
+- Building complete and functional software products.
+- Improving software architecture and project organization.
 
-- **Архитектуре:** пониманию общей структуры проекта и взаимодействия компонентов.
-- **Логике:** пониманию внутреннего устройства системы и принципов её работы.
-- **Интеграции:** объединению отдельных модулей и программных компонентов.
-- **Серверной части:** настройке окружения и организации взаимодействия клиента с сервером.
-- **Git:** контролю версий, сохранению изменений и организации работы над проектом.
-- **AI:** использованию современных AI-инструментов для анализа, разработки и решения технических задач.
-- **Завершению:** тестированию, исправлению ошибок, доработке и доведению проекта до полноценного релиза.
+## My Main Goal — Finish What I Start
 
-## 🎯 Цели и развитие
+I don't want to limit myself to prototypes or isolated features.
 
-- Профессиональное развитие в C# и экосистеме .NET.
-- Углублённое изучение .NET, WPF и .NET MAUI.
-- Развитие навыков проектирования сложных программных систем.
-- Изучение серверных технологий, API и сетевой архитектуры.
-- Развитие навыков работы с базами данных.
-- Углубление знаний в Unity и Godot Engine.
-- Повышение качества архитектуры и организации проектов.
-- Изучение современных инструментов AI-assisted development.
-- Создание полноценных программных продуктов с продуманной архитектурой.
+I aim to bring my projects to completion: implementing planned functionality, fixing bugs, refining the architecture, making improvements, and releasing fully functional products.
 
-### 🚀 Главная цель — доводить проекты до конца
+To me, a finished project is a complete and cohesive software product — not just a collection of working features.
 
-Одна из моих главных целей — не ограничиваться созданием прототипов и отдельных функций.
+## My Journey in Development
 
-Я стремлюсь доводить собственные проекты до завершённых версий: реализовывать запланированный функционал, устранять ошибки, проводить доработки, улучшать архитектуру и выпускать полноценный результат.
+My journey started with **Newcatroid**, where I spent several years creating personal projects and experimenting with logic, algorithms, and different mechanics.
 
-Для меня завершённая версия проекта — это не просто работающий код, а целостный программный продукт.
+Over time, my interest in development grew into learning full-fledged programming languages and modern development tools.
 
-## 📖 Мой путь в разработке
+Today, my main programming language is **C#**. I'm actively exploring the .NET ecosystem, building Windows applications, and working with software architecture, server-side components, and client-server communication.
 
-Мой путь начался с **Newcatroid**, где на протяжении нескольких лет я создавал собственные проекты, экспериментировал с алгоритмами, логикой и различными программными механиками.
-
-Постепенно интерес к разработке перерос в изучение полноценных языков программирования и современных технологий.
-
-Со временем я перешёл к C#, начал изучать экосистему .NET, создавать Windows-приложения, работать с архитектурой и осваивать клиент-серверное взаимодействие.
-
-Сейчас продолжаю развиваться в направлении разработки программных систем, изучаю новые инструменты и технологии, работаю над собственными проектами и стремлюсь расширять технические знания.
-
-Мой интерес заключается не только в реализации отдельных задач, но и в понимании того, как устроена программа целиком — от первоначальной идеи до готового продукта.
+My main goal is to create more than just individual applications — I want to build complete software products with well-designed architecture, logic, and component interaction.
 
 ---
 
-## 🔗 Контакты
+## Contacts
 
-📱 **Telegram нашей команды:** [L1neSoft Studio](https://t.me/l1nesoft_studio)
+**Telegram:** [L1nemiq](https://t.me/l1nemiq)
 
-💻 **GitHub:** [github.com/L1nemiq](https://github.com/L1nemiq)
+**Team Telegram:** [L1nesoft Studio](https://t.me/l1nesoft_studio)
+
+**GitHub:** [github.com/L1nemiq](https://github.com/L1nemiq)
 
 ---
 
-\<p align="center">
-&#x20; 🕷️ \<b>Спасибо, что заглянули в мой профиль!\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<i>Build. Improve. Finish. Repeat.\</i>
-\</p>
+**Build. Improve. Finish. Repeat.**
